@@ -18,7 +18,7 @@ CLASSES = ['Avulsion fracture', 'Comminuted fracture', 'Fracture Dislocation',
            'Longitudinal fracture', 'Normal', 'Oblique fracture',
            'Pathological fracture', 'Spiral Fracture']
 
-st.set_page_config(page_title='Fracture AI | Research Studio', layout='wide', initial_sidebar_state='expanded')
+st.set_page_config(page_title='Bone Break Clasification| Research Studio', layout='wide', initial_sidebar_state='expanded')
 st.markdown("""
 <style>
 .block-container {width: 100%; max-width: 1180px; box-sizing: border-box; padding: 4.5rem clamp(1rem, 3vw, 2rem) 3rem; margin-inline: auto;}
@@ -109,7 +109,7 @@ def navigate(target):
     st.session_state.navigation = target
 
 with st.sidebar:
-    st.markdown('<div class="eyebrow">Research Studio</div><div class="brand">Fracture AI</div>', unsafe_allow_html=True)
+    st.markdown('<div class="eyebrow">Research Studio</div><div class="brand">Bone Break Classification</div>', unsafe_allow_html=True)
     st.caption('VGG16 / Radiographic image classification')
     st.divider()
     page = st.radio('Workspace', PAGES, key='navigation')
