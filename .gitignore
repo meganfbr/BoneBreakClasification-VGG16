@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+app_backup.py
+app_working_backup.py
+test_streamlit.py
+
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

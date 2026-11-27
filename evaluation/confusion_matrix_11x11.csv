@@ -1,0 +1,12 @@
+Kelas_Asli,Avulsion fracture,Comminuted fracture,Fracture Dislocation,Greenstick fracture,Hairline Fracture,Impacted fracture,Longitudinal fracture,Normal,Oblique fracture,Pathological fracture,Spiral Fracture
+Avulsion fracture,11,0,0,0,0,0,0,0,0,0,0
+Comminuted fracture,0,16,0,0,0,0,0,0,0,0,0
+Fracture Dislocation,0,0,16,0,0,0,0,0,0,0,0
+Greenstick fracture,0,0,0,9,0,0,0,0,0,0,0
+Hairline Fracture,0,0,0,0,9,0,0,0,0,0,0
+Impacted fracture,0,0,0,0,0,7,1,0,0,0,0
+Longitudinal fracture,0,0,0,0,0,0,12,0,0,0,0
+Normal,0,0,0,0,0,0,0,10,0,0,0
+Oblique fracture,0,0,0,0,0,1,0,0,9,0,0
+Pathological fracture,0,0,0,0,0,0,0,0,0,19,0
+Spiral Fracture,0,0,0,0,0,0,0,0,0,0,5

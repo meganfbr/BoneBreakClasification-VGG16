@@ -1,0 +1,13 @@
+{
+    "model_name": "functional",
+    "image_size": [
+        256,
+        256
+    ],
+    "color_mode": "RGB",
+    "preprocessing": "vgg16.preprocess_input",
+    "num_classes": 11,
+    "output_activation": "softmax",
+    "tensorflow_version": "2.21.0",
+    "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]"
+}

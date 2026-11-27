@@ -1,0 +1,2 @@
+jumlah_data,jumlah_benar,jumlah_salah,accuracy,accuracy_persen,top3_accuracy,top3_accuracy_persen
+125,123,2,0.984,98.4,0.984,98.4
